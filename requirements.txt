@@ -1,0 +1,11 @@
+discord.py>=2.7,<3
+livekit>=1.4,<2
+yt-dlp[default]
+ytmusicapi>=1.12
+faster-whisper>=1.2
+av
+numpy
+pillow>=11
+pyyaml
+tzdata
+python-dotenv
