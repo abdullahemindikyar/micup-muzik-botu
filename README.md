@@ -2,8 +2,6 @@
 
 [Micup](https://micup.gg) ses kanalları için Türkçe müzik ve oyun botu.
 
-**Geliştiren:** Abdullah Emin Dikyar
-
 - YouTube, YouTube Music ve Apple Music linkinden ya da şarkı adından çalar
 - Kanalda kapak, süre ve kelime kelime yanan şarkı sözlerini gösterir
 - Sohbetteki butonlarla, yazarak ("lavuk şarkıyı geç") ya da konuşarak yönetilir
